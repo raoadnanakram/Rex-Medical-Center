@@ -15,6 +15,6 @@ export const SOCIAL = {
 
 export const PHONES = {
   main: { label: 'Phone', display: '0324 4409797', href: 'tel:+923244409797' },
-  whatsapp: { label: 'WhatsApp', display: '0324 4409979', href: 'https://wa.me/923244409979', number: '923244409979' },
+  whatsapp: { label: 'WhatsApp', display: '0324 4409797', href: 'https://wa.me/923244409797', number: '923244409797' },
   landline: { label: 'Landline', display: '042 35524099', href: 'tel:+924235524099' },
 };

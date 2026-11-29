@@ -1,5 +1,5 @@
 // src/components/WhatsAppFloat.jsx
-// Poori website par LEFT side neeche WhatsApp ka official icon (floating button).
+// Poori website par RIGHT side neeche WhatsApp ka official icon (floating button).
 // Number ya message badalna ho to sirf neeche ki 2 lines badlein.
 const WHATSAPP_NUMBER = '923244409797'; // country code ke saath, + aur spaces ke baghair
 const WHATSAPP_MESSAGE = 'Assalam o Alaikum! I would like to know more about REX Medical Complex.';
@@ -31,7 +31,7 @@ export default function WhatsAppFloat() {
         rel="noopener noreferrer"
         aria-label="Chat with us on WhatsApp"
         title="Chat with us on WhatsApp"
-        className="rx-wa-pop group fixed left-4 sm:left-6 z-40 flex items-center focus:outline-none"
+        className="rx-wa-pop group fixed right-4 sm:right-6 z-40 flex flex-row-reverse items-center focus:outline-none"
         style={{ bottom: 'max(1.5rem, env(safe-area-inset-bottom))' }}
       >
         <span className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] text-white shadow-2xl shadow-green-700/40 ring-4 ring-white/80 transition-all duration-300 group-hover:scale-110 group-hover:bg-[#1ebe5b] group-hover:shadow-green-700/60 group-active:scale-95 group-focus-visible:ring-[#25D366]/50">
@@ -41,7 +41,7 @@ export default function WhatsAppFloat() {
           </svg>
         </span>
 
-        <span className="ml-3 hidden sm:block whitespace-nowrap bg-white text-slate-800 text-xs font-bold px-4 py-2.5 rounded-full shadow-xl border border-slate-100 opacity-0 -translate-x-3 pointer-events-none transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0">
+        <span className="mr-3 hidden sm:block whitespace-nowrap bg-white text-slate-800 text-xs font-bold px-4 py-2.5 rounded-full shadow-xl border border-slate-100 opacity-0 translate-x-3 pointer-events-none transition-all duration-300 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0">
           Chat with us
         </span>
       </a>
