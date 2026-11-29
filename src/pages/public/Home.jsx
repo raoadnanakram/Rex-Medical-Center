@@ -42,6 +42,8 @@ import contactDr from '../../assets/images/team/Abdulrehman.webp';
 
 const dynamicWords = ["trusted", "expert", "experienced"];
 const BOOK_LINK = "/book-a-free-consult";
+const REVIEWS_LINK = "/reviews";
+
 
 // ================= DATA =================
 // Verified patient reviews for Naveed Ahmed Aftab Bhutta, copied word for word from oladoc
@@ -1188,14 +1190,15 @@ export const ReviewsCarouselSection = () => {
               <span className="font-semibold text-white">4.9/5</span> from 3,714 verified patient reviews for Naveed Ahmed Aftab Bhutta on oladoc &rarr;
             </a>
 
-            <Link
-              to={BOOK_LINK}
-              className="inline-flex items-center gap-3 bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold px-7 py-4 rounded-full shadow-lg hover:shadow-teal-500/25 transition-all duration-300 group text-sm"
-            >
-              <Calendar className="w-4 h-4" />
-              <span>Book Consultation</span>
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-            </Link>
+            
+<Link
+  to={REVIEWS_LINK}
+  className="inline-flex items-center gap-3 bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold px-7 py-4 rounded-full shadow-lg hover:shadow-teal-500/25 transition-all duration-300 group text-sm"
+>
+  <Calendar className="w-4 h-4" />
+  <span>Write a Review</span>
+  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+</Link>
           </motion.div>
 
           <motion.div 
