@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./jsx-runtime-CU3EbJiN.js";import{_ as n,g as r,h as i}from"./index-D5O3W1Gt.js";var a=e(t(),1);function o(){!r.current&&i();let[e]=(0,a.useState)(n.current);return e}export{o as t};
